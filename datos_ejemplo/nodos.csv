@@ -1,0 +1,12 @@
+tipo,id,x,y,demanda,capacidad,costo_fijo
+planta,PLANTA,0,0,0,0,0
+centro,CA_NORTE,30,60,0,40,420
+centro,CA_ESTE,60,30,0,40,380
+centro,CA_SUR,25,20,0,35,350
+cliente,MERCADO_01,20,75,6,0,0
+cliente,MERCADO_02,45,70,8,0,0
+cliente,MERCADO_03,70,55,5,0,0
+cliente,MERCADO_04,80,25,9,0,0
+cliente,MERCADO_05,55,15,4,0,0
+cliente,MERCADO_06,15,35,7,0,0
+cliente,MERCADO_07,35,40,6,0,0
